@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Anna Ingredients | Pure Cashews, Millets &amp; Natural Foods</title>
+  <meta
+    name="description"
+    content="Explore farm-fresh cashews, organic millets, dry fruits, and cold-pressed oils from Anna Ingredients. Choose your preferred weight variant and order directly."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              deep: '#0b521d',
+              dark: '#094417',
+              green: '#16732d',
+              leaf: '#3a913a',
+              sage: '#eef6e5',
+              sageAlt: '#e4f0d6',
+              cream: '#f7faf3',
+              gold: '#f5a623',
+            },
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-white text-[#2d3a2f] antialiased selection:bg-[#d7ecd0] selection:text-[#0b521d]">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="topbar-bg text-white text-[12px] font-medium">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="tel:+918098286815" class="inline-flex items-center gap-1.5 hover:text-[#d7f0c9] transition-colors">
+          <svg class="w-3.5 h-3.5 text-[#a9e098]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          <span>+91 80982 86815</span>
+        </a>
+        <span class="text-white/35">|</span>
+        <a href="mailto:annaingredients@gmail.com" class="inline-flex items-center gap-1.5 hover:text-[#d7f0c9] transition-colors">
+          <svg class="w-3.5 h-3.5 text-[#a9e098]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          <span>annaingredients@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-1.5 mx-auto lg:mx-0">
+        <svg class="w-4 h-4 text-[#a9e098]" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/>
+        </svg>
+        <span>100% Natural &amp; Farm Fresh • <strong>FSSAI: 2242202300305</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header id="main-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#edf2ea] transition-shadow duration-200">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-[76px] flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0" aria-label="Anna Ingredients Home">
+        <svg class="h-11 sm:h-12 w-auto" viewBox="0 0 215 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 12C18 8.686 20.686 6 24 6H48C56.837 6 64 13.163 64 22V50C64 53.314 61.314 56 58 56H24C14.059 56 6 47.941 6 38C6 29.5 12.1 22.8 20.8 22.2H52V19.5C52 16.5 49.5 14 46.5 14H24C20.686 14 18 13.5 18 12Z" fill="#0d9043"/>
+          <path d="M18 38C18 33.582 21.582 30 26 30H52V46H26C21.582 46 18 42.418 18 38Z" fill="#ffffff"/>
+          <path d="M22 14C20 14 18.5 12.2 18.5 10C18.5 7.8 20.5 6 24 6H48C54.5 6 60.2 10 62.6 15.6C59.2 10.6 53.2 8.2 46.2 8.2H24C22.4 8.2 21.5 9.2 21.5 10.5C21.5 12 22.5 14 22 14Z" fill="#35b253"/>
+          <text x="76" y="31" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="25" letter-spacing="2.2" fill="#0b5a27" transform="scale(0.86, 1.18) translate(12, -2)">ANNA</text>
+          <text x="77" y="47" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="11.2" letter-spacing="2.4" fill="#174d28">INGREDIENTS</text>
+          <text x="77" y="56.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="500" font-size="6.4" letter-spacing="1.8" fill="#5e7262">HEALTHY FOODS</text>
+        </svg>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-2 xl:gap-3" aria-label="Primary Navigation">
+        <a href="index.html" class="px-4 py-2 rounded-full text-sm font-medium text-[#1b2e1e] hover:text-[#0b521d] hover:bg-[#eef6e5] transition-colors">Home</a>
+        <a href="about.html" class="px-4 py-2 rounded-full text-sm font-medium text-[#1b2e1e] hover:text-[#0b521d] hover:bg-[#eef6e5] transition-colors">About Us</a>
+        <button
+          id="mega-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="products-mega-menu"
+          class="mega-menu-trigger px-5 py-2 rounded-full text-sm font-semibold bg-[#0b521d] text-white shadow-sm hover:bg-[#0e6625] transition-colors inline-flex items-center gap-1.5 cursor-pointer"
+        >
+          <span>Our Products</span>
+          <svg class="w-3.5 h-3.5 opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <a href="contact.html" class="px-4 py-2 rounded-full text-sm font-medium text-[#1b2e1e] hover:text-[#0b521d] hover:bg-[#eef6e5] transition-colors">Contact Us</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <button type="button" data-open-search aria-label="Search products" class="w-10 h-10 rounded-full flex items-center justify-center text-[#1a2c1d] hover:bg-[#eef6e5] hover:text-[#0b521d] transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+        </button>
+        <button type="button" data-open-cart aria-label="Open shopping cart" class="relative w-10 h-10 rounded-full flex items-center justify-center text-[#1a2c1d] hover:bg-[#eef6e5] hover:text-[#0b521d] transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+          </svg>
+          <span class="cart-badge absolute top-1 right-0.5 min-w-[17px] h-[17px] px-1 rounded-full bg-[#f5b423] text-[#1f291e] text-[10px] font-bold flex items-center justify-center leading-none shadow-sm">0</span>
+        </button>
+        <button type="button" data-open-mobile-menu aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full flex items-center justify-center text-[#1a2c1d] hover:bg-[#eef6e5] transition-colors cursor-pointer">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- MEGA MENU -->
+    <div
+      id="products-mega-menu"
+      class="mega-menu-panel hidden lg:block absolute left-0 right-0 top-full bg-white border-t border-[#e8efe4] shadow-[0_24px_48px_-16px_rgba(11,82,29,0.18)] z-50"
+      aria-label="Our Products Menu"
+    >
+      <div class="max-w-[1280px] mx-auto px-6 lg:px-8 py-8 grid grid-cols-12 gap-8 items-stretch">
+        <div class="col-span-9 flex flex-col justify-between gap-7">
+          <div class="grid grid-cols-4 gap-6">
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-3">Cashew</h4>
+              <ul class="space-y-2.5 text-[13.5px] text-[#334235]">
+                <li><a href="product.html?id=cashew-nuts-1kg" class="hover:text-[#0b521d] transition-colors">Cashew Nuts</a></li>
+                <li><a href="product.html?id=w240-cashews-1kg" class="hover:text-[#0b521d] transition-colors">W240 Cashews</a></li>
+                <li><a href="product.html?id=cashew-2pcs-850g" class="hover:text-[#0b521d] transition-colors">2 Pcs Cashews (850g)</a></li>
+                <li><a href="product.html?id=cashew-4pcs-650g" class="hover:text-[#0b521d] transition-colors">4 Pcs Cashews (650g)</a></li>
+                <li><a href="index.html#products" class="text-[13px] font-semibold text-[#d97706] hover:text-[#b45309]">+ Shop all</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-3">Dry Fruits</h4>
+              <ul class="space-y-2.5 text-[13.5px] text-[#334235]">
+                <li><a href="product.html?id=premium-dry-fruits" class="hover:text-[#0b521d] transition-colors">Assorted Dry Fruits</a></li>
+                <li><a href="index.html#products" class="text-[13px] font-semibold text-[#d97706] hover:text-[#b45309]">+ Shop all</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-3">Cold Pressed Oil</h4>
+              <ul class="space-y-2.5 text-[13.5px] text-[#334235]">
+                <li><a href="product.html?id=cold-pressed-oil-1l" class="hover:text-[#0b521d] transition-colors">Cold Pressed Oil</a></li>
+                <li><a href="index.html#products" class="text-[13px] font-semibold text-[#d97706] hover:text-[#b45309]">+ Shop all</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-3">Millets</h4>
+              <ul class="space-y-2.5 text-[13.5px] text-[#334235]">
+                <li><a href="product.html?id=organic-millets-combo" class="hover:text-[#0b521d] transition-colors">Organic Millets Combo</a></li>
+                <li><a href="index.html#products" class="text-[13px] font-semibold text-[#d97706] hover:text-[#b45309]">+ Shop all</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="grid grid-cols-4 gap-6 pt-5 border-t border-[#edf2ea]">
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-2">Why Anna Ingredients</h4>
+              <p class="text-[13px] text-[#435245] leading-relaxed">100% pure, unpolished, farm-fresh foods with zero preservatives.</p>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-2">Pack Formats</h4>
+              <p class="text-[13px] text-[#435245] leading-relaxed">Everyday pouches, family packs &amp; airtight freshness jars.</p>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-2">Compliance</h4>
+              <p class="text-[13px] font-semibold text-[#0b521d]">FSSAI: 2242202300305</p>
+            </div>
+            <div>
+              <h4 class="text-[11.5px] font-extrabold uppercase tracking-[0.06em] text-[#d97706] mb-2">Direct Order</h4>
+              <a href="tel:+918098286815" class="text-[13px] font-semibold text-[#0b521d] hover:underline">+91 80982 86815</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-3 relative rounded-2xl overflow-hidden min-h-[250px] flex flex-col justify-end p-5 text-white shadow-lg">
+          <img src="assets/images/about-cashews.jpg" alt="Wholesome Natural Foods" class="absolute inset-0 w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#082e12]/95 via-[#0b441b]/65 to-[#0b441b]/25"></div>
+          <div class="relative z-10">
+            <h4 class="font-serif-display text-[20px] font-bold leading-tight">Wholesome Natural Foods</h4>
+            <p class="text-[12.5px] text-white/90 mt-1.5 leading-relaxed">Farm-fresh cashews, millets, dry fruits &amp; cold pressed oils.</p>
+            <a href="index.html#products" class="mt-4 w-full inline-flex items-center justify-center py-2.5 px-4 rounded-full bg-[#f59e0b] hover:bg-[#d97706] text-white text-[13px] font-bold shadow-md transition-colors">
+              Shop All Products
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumb Strip -->
+    <div class="bg-[#f6faf2] border-b border-[#e5eee0]">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#4c5e4f]">
+          <a href="index.html" class="hover:text-[#0b521d] hover:underline">Home</a>
+          <span class="opacity-45">/</span>
+          <a href="index.html#products" class="hover:text-[#0b521d] hover:underline">Our Products</a>
+          <span class="opacity-45">/</span>
+          <span id="pd-breadcrumb-cat" class="text-[#0b521d]">Cashew</span>
+          <span class="opacity-45">/</span>
+          <span id="pd-breadcrumb-name" class="text-[#18291b]">Product Details</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- PRODUCT DETAIL SHOWCASE -->
+    <section id="product-detail-root" class="py-10 sm:py-14 bg-white">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left: Image Gallery -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="global-product-card__media relative aspect-square rounded-3xl overflow-hidden flex items-center justify-center shadow-sm">
+              <span id="pd-discount-badge" class="global-product-card__badge absolute top-5 left-5 z-10 inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-extrabold tracking-wide uppercase">
+                21% OFF
+              </span>
+              <span class="absolute top-5 right-5 z-10 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/95 border border-[#dcead0] text-[11px] font-bold text-[#0b521d] shadow-sm">
+                <svg class="w-3.5 h-3.5 text-[#3a913a]" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/>
+                </svg>
+                <span>100% Natural</span>
+              </span>
+              <img
+                id="pd-main-image"
+                src="assets/images/prod-cashew-bowl.jpg"
+                alt="Product image"
+                class="w-full h-full object-contain p-8 sm:p-10 mix-blend-multiply transition-all duration-300"
+              />
+            </div>
+
+            <!-- Thumbnails -->
+            <div id="pd-thumbnails" class="grid grid-cols-4 gap-3"></div>
+          </div>
+
+          <!-- Right: Info, Weight Variants & CTA -->
+          <div class="lg:col-span-6">
+            <div class="flex flex-wrap items-center gap-2.5 mb-2">
+              <span class="text-xs font-extrabold uppercase tracking-[0.1em] text-[#3a913a]">Anna Ingredients</span>
+              <span class="text-[#cbd5ca]">•</span>
+              <span id="pd-category-pill" class="px-2.5 py-0.5 rounded-full bg-[#eef6e5] text-[#0b521d] text-[11px] font-bold">Cashew</span>
+              <span id="pd-stock-badge" class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold inline-flex items-center gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> In Stock
+              </span>
+            </div>
+
+            <h1 id="pd-title" class="font-serif-display text-[30px] sm:text-[38px] font-bold text-[#0e3d19] leading-tight uppercase">
+              Cashew Nuts
+            </h1>
+
+            <!-- Short Description -->
+            <p id="pd-description" class="mt-4 text-[15px] text-[#3a4a3c] leading-relaxed">
+              Farm-fresh whole cashew nuts naturally sun-dried for creamy richness and crunch.
+            </p>
+
+            <!-- Dynamic Price Block -->
+            <div class="mt-5 p-4 rounded-2xl bg-[#f6faf2] border border-[#dfecd4]">
+              <div class="flex flex-wrap items-baseline gap-2.5">
+                <span id="pd-price" class="text-[28px] sm:text-[32px] font-extrabold text-[#111812] leading-none">Rs. 380</span>
+                <span id="pd-mrp" class="text-sm font-medium text-[#8a938b]">MRP <span class="line-through">Rs. 480</span></span>
+                <span id="pd-save" class="text-sm font-bold text-[#137a35]">You save Rs. 100 (21%)</span>
+              </div>
+              <p class="text-xs text-[#6f7b71] mt-1.5">Inclusive of all taxes • Freshly packed to order</p>
+            </div>
+
+            <!-- Weight Variant Selector -->
+            <div class="mt-6">
+              <div class="flex items-center justify-between mb-2.5">
+                <label class="text-xs font-extrabold uppercase tracking-wider text-[#1c2f1f]">Select Weight / Pack</label>
+                <span id="pd-selected-variant-label" class="text-xs font-semibold text-[#0b521d]">1 kg</span>
+              </div>
+              <div id="pd-variants" class="flex flex-wrap gap-2.5"></div>
+            </div>
+
+            <!-- Quantity & CTAs -->
+            <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <!-- Qty Stepper -->
+              <div class="inline-flex items-center justify-between border border-[#cbd9c7] rounded-xl bg-white h-12 px-1 shrink-0 sm:w-[132px]">
+                <button id="pd-qty-dec" type="button" aria-label="Decrease quantity" class="w-10 h-10 rounded-lg hover:bg-[#eef6e5] text-[#0b521d] text-lg font-bold cursor-pointer">−</button>
+                <span id="pd-qty-val" class="text-sm font-extrabold text-[#142a17]">1</span>
+                <button id="pd-qty-inc" type="button" aria-label="Increase quantity" class="w-10 h-10 rounded-lg hover:bg-[#eef6e5] text-[#0b521d] text-lg font-bold cursor-pointer">+</button>
+              </div>
+
+              <!-- Add to Cart -->
+              <button
+                id="pd-add-to-cart"
+                type="button"
+                class="global-product-card__cta flex-1 h-12 px-6 rounded-xl text-sm font-bold inline-flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                </svg>
+                <span>Add to Cart</span>
+              </button>
+
+              <!-- WhatsApp Quick Order -->
+              <a
+                id="pd-whatsapp-btn"
+                href="https://wa.me/918098286815"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="h-12 px-5 rounded-xl bg-[#25D366] hover:bg-[#1fb858] text-[#062e12] text-sm font-extrabold inline-flex items-center justify-center gap-2 shadow-sm transition-colors shrink-0"
+              >
+                <span>Order on WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Key Trust Badges -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-7 pt-6 border-t border-[#e9efe6]">
+              <div class="flex flex-col items-center text-center gap-1.5">
+                <div class="w-10 h-10 rounded-full bg-[#eef6e5] text-[#0b521d] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+                </div>
+                <span class="text-[11px] font-bold text-[#2d3a2f]">100% Pure</span>
+              </div>
+              <div class="flex flex-col items-center text-center gap-1.5">
+                <div class="w-10 h-10 rounded-full bg-[#eef6e5] text-[#0b521d] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/></svg>
+                </div>
+                <span class="text-[11px] font-bold text-[#2d3a2f]">FSSAI Certified</span>
+              </div>
+              <div class="flex flex-col items-center text-center gap-1.5">
+                <div class="w-10 h-10 rounded-full bg-[#eef6e5] text-[#0b521d] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4z"/></svg>
+                </div>
+                <span class="text-[11px] font-bold text-[#2d3a2f]">Fast Delivery</span>
+              </div>
+              <div class="flex flex-col items-center text-center gap-1.5">
+                <div class="w-10 h-10 rounded-full bg-[#eef6e5] text-[#0b521d] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <span class="text-[11px] font-bold text-[#2d3a2f]">Farm Fresh</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Details Tabs -->
+        <div class="mt-14 bg-[#fafcf8] rounded-3xl border border-[#e3ecdf] p-6 sm:p-8">
+          <div class="flex flex-wrap gap-2 border-b border-[#e0ebda] pb-4 mb-5" role="tablist">
+            <button type="button" data-pd-tab="desc" class="pd-tab-btn px-5 py-2 rounded-full text-sm font-bold bg-[#0b521d] text-white hover:bg-[#0e6625] cursor-pointer">Description</button>
+            <button type="button" data-pd-tab="storage" class="pd-tab-btn px-5 py-2 rounded-full text-sm font-semibold text-[#334235] hover:bg-[#eef6e5] cursor-pointer">Quality &amp; Storage</button>
+            <button type="button" data-pd-tab="shipping" class="pd-tab-btn px-5 py-2 rounded-full text-sm font-semibold text-[#334235] hover:bg-[#eef6e5] cursor-pointer">Shipping Info</button>
+          </div>
+          <div id="pd-tab-desc" class="pd-tab-panel text-sm sm:text-[15px] text-[#3a4a3c] leading-relaxed space-y-2.5">
+            <p id="pd-long-desc"></p>
+            <ul class="list-disc pl-5 space-y-1.5 text-[#2f3d31]">
+              <li>Carefully hand-sorted and hygienically packed at our Sozhatharam facility (Cuddalore).</li>
+              <li>Zero artificial colors, preservatives, or added flavors.</li>
+              <li>Licensed under FSSAI No. <strong>2242202300305</strong>.</li>
+            </ul>
+          </div>
+          <div id="pd-tab-storage" class="pd-tab-panel hidden text-sm sm:text-[15px] text-[#3a4a3c] leading-relaxed space-y-2">
+            <p>Store in a cool, dry place away from direct sunlight. After opening, keep tightly sealed in an airtight container to lock in freshness and crunch.</p>
+            <p>Processed &amp; Packed at: <strong>482, Main Road, Sozhatharam, Cuddalore - 908701</strong>.</p>
+          </div>
+          <div id="pd-tab-shipping" class="pd-tab-panel hidden text-sm sm:text-[15px] text-[#3a4a3c] leading-relaxed space-y-2">
+            <p>Orders are hygienically packed and dispatched within 24 hours from our Cuddalore facility via trusted courier partners.</p>
+            <p>For bulk or wholesale shipping inquiries, call <strong>+91 80982 86815</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELATED PRODUCTS (Reusable ProductCard Component) -->
+    <section class="py-12 sm:py-16 bg-white border-t border-[#edf2ea]">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-center gap-3 sm:gap-4 mb-10">
+          <span class="section-line"></span>
+          <svg class="w-5 h-5 text-[#439c3e] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/>
+          </svg>
+          <h2 class="font-serif-display text-[26px] sm:text-[32px] font-bold text-[#0e3d19] text-center">
+            Related Products
+          </h2>
+          <svg class="w-5 h-5 text-[#439c3e] -scale-x-100 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/>
+          </svg>
+          <span class="section-line-right"></span>
+        </div>
+
+        <div id="related-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="relative bg-white pt-10 overflow-hidden border-t border-[#edf2ea]">
+    <div class="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-3 flex flex-col items-start">
+          <a href="index.html" aria-label="Anna Ingredients Home">
+            <svg class="h-14 w-auto" viewBox="0 0 215 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 12C18 8.686 20.686 6 24 6H48C56.837 6 64 13.163 64 22V50C64 53.314 61.314 56 58 56H24C14.059 56 6 47.941 6 38C6 29.5 12.1 22.8 20.8 22.2H52V19.5C52 16.5 49.5 14 46.5 14H24C20.686 14 18 13.5 18 12Z" fill="#0d9043"/>
+              <path d="M18 38C18 33.582 21.582 30 26 30H52V46H26C21.582 46 18 42.418 18 38Z" fill="#ffffff"/>
+              <path d="M22 14C20 14 18.5 12.2 18.5 10C18.5 7.8 20.5 6 24 6H48C54.5 6 60.2 10 62.6 15.6C59.2 10.6 53.2 8.2 46.2 8.2H24C22.4 8.2 21.5 9.2 21.5 10.5C21.5 12 22.5 14 22 14Z" fill="#35b253"/>
+              <text x="76" y="31" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="25" letter-spacing="2.2" fill="#0b5a27" transform="scale(0.86, 1.18) translate(12, -2)">ANNA</text>
+              <text x="77" y="47" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="11.2" letter-spacing="2.4" fill="#174d28">INGREDIENTS</text>
+              <text x="77" y="56.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="500" font-size="6.4" letter-spacing="1.8" fill="#5e7262">HEALTHY FOODS</text>
+            </svg>
+          </a>
+          <p class="mt-3 text-sm text-[#58665a] leading-relaxed max-w-[230px]">
+            Bringing pure, farm-fresh cashews, millets &amp; natural foods to every healthy kitchen.
+          </p>
+          <div class="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#eef6e5] border border-[#d6e7ca] text-xs text-[#0e3d19]">
+            <svg class="w-4 h-4 text-[#0b521d] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z"/>
+            </svg>
+            <span><strong>FSSAI:</strong> 2242202300305</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h4 class="text-[16px] font-bold text-[#142a17] mb-3.5">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-[#435245]">
+            <li><a href="index.html" class="hover:text-[#0b521d] transition-colors">Home</a></li>
+            <li><a href="index.html#products" class="hover:text-[#0b521d] transition-colors">Our Products</a></li>
+            <li><a href="about.html" class="hover:text-[#0b521d] transition-colors">About Us</a></li>
+            <li><a href="contact.html" class="hover:text-[#0b521d] transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h4 class="text-[16px] font-bold text-[#142a17] mb-3.5">Categories</h4>
+          <ul class="space-y-2.5 text-sm text-[#435245]">
+            <li><a href="index.html#products" class="hover:text-[#0b521d] transition-colors">Cashew</a></li>
+            <li><a href="index.html#products" class="hover:text-[#0b521d] transition-colors">Dry Fruits</a></li>
+            <li><a href="index.html#products" class="hover:text-[#0b521d] transition-colors">Cold Pressed Oil</a></li>
+            <li><a href="index.html#products" class="hover:text-[#0b521d] transition-colors">Millets</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h4 class="text-[16px] font-bold text-[#142a17] mb-3.5">Contact Us</h4>
+          <ul class="space-y-3 text-sm text-[#435245]">
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#142a17] shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:+918098286815" class="hover:text-[#0b521d] transition-colors">+91 80982 86815</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#142a17] shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <a href="mailto:annaingredients@gmail.com" class="hover:text-[#0b521d] transition-colors break-all">annaingredients@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-[#142a17] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+              <span class="leading-snug">
+                <strong class="text-[#142a17] font-semibold block text-xs uppercase tracking-wide">Company Address</strong>
+                Pulliyadi Street, Kurungudi, Kattumannarkovil, Cuddalore - 608301
+              </span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-[#142a17] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              <span class="leading-snug">
+                <strong class="text-[#142a17] font-semibold block text-xs uppercase tracking-wide">Process &amp; Packing</strong>
+                482, Main Road, Sozhatharam, Cuddalore - 908701
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h4 class="text-[16px] font-bold text-[#142a17] mb-3.5">Follow Us</h4>
+          <div class="flex items-center gap-2.5">
+            <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-[#1a241b] text-white hover:bg-[#0b521d] flex items-center justify-center transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+            <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-[#1a241b] text-white hover:bg-[#0b521d] flex items-center justify-center transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.334 3.608 1.31.975.975 1.247 2.242 1.31 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.334 2.633-1.31 3.608-.975.975-2.242 1.247-3.608 1.31-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.334-3.608-1.31-.975-.975-1.247-2.242-1.31-3.608-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.062-1.366.334-2.633 1.31-3.608.975-.975 2.242-1.247 3.608-1.31 1.266-.058 1.646-.07 4.85-.07zm0 5.838a3.999 3.999 0 100 7.998 3.999 3.999 0 000-7.998zm6.406-1.683a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0zM12 10a2 2 0 110 4 2 2 0 010-4z"/></svg></a>
+            <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-[#1a241b] text-white hover:bg-[#0b521d] flex items-center justify-center transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.94 5a2 2 0 11-4-.002 2 2 0 014 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"/></svg></a>
+            <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-[#1a241b] text-white hover:bg-[#0b521d] flex items-center justify-center transition-colors"><svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M21.58 7.19a2.51 2.51 0 00-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42a2.51 2.51 0 00-1.77 1.77A26.1 26.1 0 002 12a26.1 26.1 0 00.42 4.81 2.51 2.51 0 001.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42a2.51 2.51 0 001.77-1.77A26.1 26.1 0 0022 12a26.1 26.1 0 00-.42-4.81zM10 15.17V8.83L15.5 12 10 15.17z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="topbar-bg text-[#d9ebd5] text-[12px]">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center">
+        <p>&copy; 2026 Anna Ingredients. All Rights Reserved.</p>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a href="#" class="hover:text-white transition-colors">Terms &amp; Conditions</a>
+          <span class="text-white/35">|</span>
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+          <span class="text-white/35">|</span>
+          <a href="#" class="hover:text-white transition-colors">Shipping Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div id="mobile-drawer" class="drawer-backdrop fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px]">
+    <div class="drawer-panel-left absolute left-0 top-0 bottom-0 w-[300px] max-w-[85vw] bg-white shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-[#e9efe6]">
+        <span class="font-serif-display text-lg font-bold text-[#0b521d]">Anna Ingredients</span>
+        <button type="button" data-close-target="mobile-drawer" aria-label="Close menu" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-[#eef6e5] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <nav class="p-4 space-y-1 flex-1 overflow-y-auto">
+        <a href="index.html" class="block px-4 py-2.5 rounded-xl text-[#1b2e1e] hover:bg-[#eef6e5] font-medium text-sm">Home</a>
+        <a href="about.html" class="block px-4 py-2.5 rounded-xl text-[#1b2e1e] hover:bg-[#eef6e5] font-medium text-sm">About Us</a>
+        <a href="index.html#products" class="block px-4 py-2.5 rounded-xl bg-[#0b521d] text-white font-semibold text-sm">Our Products</a>
+        <a href="contact.html" class="block px-4 py-2.5 rounded-xl text-[#1b2e1e] hover:bg-[#eef6e5] font-medium text-sm">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div id="cart-drawer" class="drawer-backdrop fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px]">
+    <div class="drawer-panel absolute right-0 top-0 bottom-0 w-full max-w-[400px] bg-white shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-[#e9efe6]">
+        <h3 class="font-serif-display text-xl font-bold text-[#0e3d19]">Your Cart</h3>
+        <button type="button" data-close-target="cart-drawer" aria-label="Close cart" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-[#eef6e5] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="flex-1 overflow-y-auto px-5">
+        <div id="cart-drawer-body"></div>
+        <!-- You May Also Like -->
+        <div id="cart-upsell-section" class="hidden pt-4 pb-5 mt-2 border-t border-[#e9efe6]">
+          <h4 class="text-xs font-extrabold uppercase tracking-[0.08em] text-[#0e3d19] mb-3">You May Also Like</h4>
+          <div id="cart-upsell-list" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-5 border-t border-[#e9efe6] bg-[#fafcf8] space-y-3.5">
+        <div>
+          <form id="coupon-form" class="flex items-center gap-2">
+            <input
+              id="coupon-input"
+              type="text"
+              placeholder="Enter coupon code"
+              class="flex-1 min-w-0 px-3.5 py-2 rounded-xl border border-[#d6e2d2] bg-white text-xs font-semibold uppercase tracking-wide text-[#142a17] placeholder:normal-case placeholder:font-normal placeholder:text-[#7e8b7f] focus:outline-none focus:border-[#0b521d]"
+            />
+            <button
+              type="submit"
+              class="shrink-0 px-4 py-2 rounded-xl bg-[#111612] hover:bg-[#0b521d] text-white text-xs font-bold transition-colors cursor-pointer"
+            >
+              Apply
+            </button>
+          </form>
+          <div id="coupon-applied-wrap" class="hidden mt-2 flex items-center justify-between px-3 py-1.5 rounded-lg bg-[#eef6e5] border border-[#cde0c6] text-xs text-[#0b521d]">
+            <span id="coupon-applied-label" class="font-bold">ANNA10 applied</span>
+            <button id="coupon-remove-btn" type="button" class="text-rose-600 hover:text-rose-700 font-bold cursor-pointer">Remove</button>
+          </div>
+          <p id="coupon-error" class="hidden mt-1.5 text-[11px] font-medium text-rose-600"></p>
+          <div id="coupon-hints" class="flex flex-wrap items-center gap-1.5 mt-2">
+            <span class="text-[10.5px] text-[#6d7c6f]">Try:</span>
+            <button type="button" data-quick-coupon="ANNA10" class="px-2 py-0.5 rounded-md bg-white border border-dashed border-[#9ab396] text-[10.5px] font-bold text-[#0b521d] hover:bg-[#eef6e5] cursor-pointer">ANNA10</button>
+            <button type="button" data-quick-coupon="FRESH50" class="px-2 py-0.5 rounded-md bg-white border border-dashed border-[#9ab396] text-[10.5px] font-bold text-[#0b521d] hover:bg-[#eef6e5] cursor-pointer">FRESH50</button>
+            <button type="button" data-quick-coupon="WELCOME100" class="px-2 py-0.5 rounded-md bg-white border border-dashed border-[#9ab396] text-[10.5px] font-bold text-[#0b521d] hover:bg-[#eef6e5] cursor-pointer">WELCOME100</button>
+          </div>
+        </div>
+
+        <div class="space-y-1.5 pt-2.5 border-t border-[#e5ede1]">
+          <div class="flex items-center justify-between text-xs text-[#58665a]">
+            <span>Subtotal</span>
+            <span id="cart-subtotal" class="font-semibold text-[#1c2f1f]">₹0</span>
+          </div>
+          <div id="cart-discount-row" class="hidden flex items-center justify-between text-xs text-[#137a35]">
+            <span>Coupon Discount</span>
+            <span id="cart-discount" class="font-bold">−₹0</span>
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <span class="text-sm font-bold text-[#142a17]">Total</span>
+            <span id="cart-total" class="text-lg font-extrabold text-[#0e3d19]">₹0</span>
+          </div>
+        </div>
+
+        <button id="checkout-btn" type="button" class="btn-brand w-full py-3 rounded-full text-sm font-semibold cursor-pointer">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH MODAL -->
+  <div id="search-modal" class="modal-wrap fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px] flex items-start justify-center pt-20 px-4">
+    <div class="modal-card w-full max-w-lg bg-white rounded-2xl shadow-2xl border border-[#e3ecdf] overflow-hidden">
+      <div class="flex items-center gap-3 px-4 py-3.5 border-b border-[#e9efe6]">
+        <svg class="w-5 h-5 text-[#0b521d] shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <input id="search-input" type="search" placeholder="Search cashews, millets, dry fruits, oil..." class="flex-1 text-sm focus:outline-none text-[#142a17]" />
+        <button type="button" data-close-target="search-modal" aria-label="Close search" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-[#eef6e5] cursor-pointer">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="search-results" class="max-h-[340px] overflow-y-auto p-2 space-y-1"></div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="fixed bottom-5 left-5 z-[60] flex flex-col gap-2"></div>
+
+  <script src="assets/js/components/ProductCard.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
